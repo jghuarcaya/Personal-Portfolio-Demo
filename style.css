@@ -1,0 +1,252 @@
+
+*, *::after, *::before{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* VARIABLES */
+
+:root{
+  --color-primary: rgb(115, 185, 122);
+  --color-secondary: rgb(233, 253, 232);
+  --color-text: rgb(10, 63, 0);
+  --font-style: "Verdana", sans-serif;
+  --font-size: 16px;
+  --padding: 1rem;
+  
+}
+
+
+/* HEADER */
+
+html{
+  font-family: var(--font-style);
+  font-size: var(--font-size);
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+  line-height: 1.5rem;
+  text-align:justify;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem; 
+  background: var(--color-primary);
+}
+
+h1{
+  font-size: 2.5rem;
+  color:var(--color-text);
+  margin: 2rem;
+  line-height: 4rem;
+}
+
+
+/* NAV BAR */
+
+nav{
+  display: flex;
+  
+  text-align: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+  background-color: var(--color-text);
+  padding: var(--padding);
+  border-radius: 8px;
+  width: 100%;
+}
+
+ul {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  list-style: none;
+}
+
+nav li a{
+  text-decoration: none;
+  font-size: 1rem;
+  color: var(--color-primary);
+  padding: 0.5rem;
+  border-radius: 4px;
+
+}
+
+nav li a:hover{
+  color: var(--color-text);
+  background-color: white;
+  text-decoration:underline;
+}
+
+/* MAIN */
+
+main{
+  margin: 1rem;
+  padding: var(--padding);
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin: 2rem;
+  text-align: center;
+  font-weight: 200;
+  letter-spacing: 0.0125rem;
+}
+
+h3{
+  font-size: 1.25rem;
+  margin: 2rem;
+  font-weight: 150;
+}
+
+p{
+  margin:1rem 0 5rem;
+  line-height: 2rem;
+}
+
+
+/* INTRO */
+
+.intro {
+  font-size: 1.25rem;
+  font-weight: 200;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+
+/* FORMS */
+form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem;
+  padding: var(--padding);
+  background-color: white;
+  border-radius: 8px;
+}
+
+fieldset{
+  border: 2px solid var(--color-text);
+  border-radius: 8px;
+  padding: var(--padding);
+  width: 80%;
+}
+
+legend {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-text);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+input, label, textarea{
+  width: 85%;
+  font-size: 1rem;
+  display:block;
+  
+}
+
+input, textarea{
+  border-radius: 6px;
+  border: 1px solid var(--color-text);
+  padding:0.5rem ;
+}
+
+.objective{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0.5rem auto 2rem;
+  width:80%;
+}
+
+input[type="submit"], input[type="reset"]{
+  color: var(--color-text);
+  background-color: var(--color-primary);
+  padding: 0.5rem 1rem;
+  margin: 0.2rem;
+  font-weight: 800;
+  border: 1px solid var(--color-text);
+  border-radius: 4px;
+  
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover{
+  color: var(--color-primary);
+  background-color: var(--color-text);
+  text-decoration: underline;
+}
+
+.buttons{
+  display: flex;
+  justify-content: center;
+  gap:1rem;
+}
+
+
+/* TABLE */
+
+table{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,td{
+  padding: var(--padding);
+  border:2px solid var(--color-text);
+}
+
+th{
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  font-weight: bold;
+}
+
+
+/* IMAGE */
+
+.image{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+img{
+  max-height: 25rem;
+  border-radius: 8px;
+}
+
+
+/* FOOTER */
+
+#copyright{
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--color-text);
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  margin-top: 2rem;
+}
+
+  

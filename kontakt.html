@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+    <html lang="de">
+
+        <head>
+            
+            <meta charset="utf-8"> 
+            <link rel="stylesheet" href="gridStyle.css">
+            <title>Jimena - Kontakt</title>
+            
+
+        </head>
+
+        <body>
+            <header>
+                <nav>
+                    <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="berufserfahrung.html">Berufserfahrung</a></li>
+                    <li><a href="sprachkentnisse.html">Sprachkentnisse</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+    
+                <h1>Möchten Sie einen virtuellen Lebenslauf wie diese?</h1>
+
+            </header>
+
+            <main class="kontakt"> 
+
+                <h3> Senden Sie Ihre Informationen und ich werde mich mit Ihnen in Verbindung setzen </h3>
+
+                <form action="store.html" method="get">
+
+                    <fieldset>
+
+                        <legend>Persönliche Daten</legend> 
+
+                        <label for="firstName">Name: </label>
+                        <input id="firstName" type="text" name="fn" pattern="[A-Z,a-z]{1,}" placeholder="Max" required>
+                        <br>
+
+                        <label for="lastName">Nachname: </label>
+                        <input id="lastName" type="text" name="ln" pattern="[A-Z,a-z]{1,}" placeholder="Mustermann" required>
+                        <br> 
+
+                        <label for="age">Alter: </label>
+                        <input id="age" type="number" name="age" min="18" placeholder=18 required>
+                        <br> 
+
+                        
+                        <label for="beschaeftigung">Beschäftigungsstatus: </label>
+                        <input type="text" id="beschaeftigung" name="beschaeftigung" list="taetigkeit" required>
+
+                            <datalist id="taetigkeit">
+                                <option value="Schüler">
+                                <option value="Student">
+                                <option value="Vollzeit berufstätig"></option>
+                                <option value="Teilzeit berufstätig"></option>
+                                <option value="Selbständig">
+                                <option value="Arbeitssuchend">
+                                <option value="Rentner">
+                                <option value="Elternzeit"></option>
+                            </datalist>
+                        
+
+
+                    </fieldset>
+
+
+                    <fieldset>
+
+                        <legend>Wozu brauchen Sie den Lebenslauf?</legend>
+                        <div class="objective">
+                        <label for="arbeit">Arbeitsstelle</label>
+                        <input id="arbeit" type="checkbox" name="zweck[]" value="arbeit"> 
+
+                        <label for="uni">Universität</label>
+                        <input id="uni" type="checkbox" name="zweck[]" value="uni">
+
+                        <label for="stipendium">Stipendium</label>
+                        <input id="stipendium" type="checkbox" name="zweck[]" value="stipendium">
+
+                        <label for="praktikum">Praktikum</label>
+                        <input id="praktikum" type="checkbox" name="zweck[]" value="praktikum">
+
+                        <label for="investoren">Investoren</label>
+                        <input id="investoren" type="checkbox" name="zweck[]" value="investoren">
+                        </div>
+
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend>Spezifikationen</legend>
+
+                        <label for="abschnit">Anzahl der Abschnitte: </label>
+                        <input id="abschnit" type="number" name="abschnit" min="1" placeholder=4 required>
+                        <br> 
+
+                        <label for="budget">Budget:</label>
+                        <input id="budget" list="budget-options" name="budget" required>
+                        <datalist id="budget-options">
+                            <option value="100">
+                            <option value="200">
+                            <option value="300">
+                            <option value="400">
+                            <option value="500">
+                            <option value="600">
+                            <option value="700">
+                            <option value="800">
+                            <option value="900">
+                            <option value="1000">
+                        </datalist>
+                        <br>
+
+
+                        <label for="frist">Frist </label>
+                        <input id="frist" type="date" name="frist" required> 
+                        <br>
+
+                    </fieldset>
+                    
+                    <fieldset> 
+
+                        <legend>Kontaktdaten</legend>
+
+                        <label for="mail">E-Mail: </label>
+                        <input id="mail" type="email" name="mail" placeholder="meinname@beispiel.de" required>
+                        <br> 
+
+                        <label for="telefon">Telefonnummer: </label>
+                        <input id="telefon" type="tel" name="tn" pattern="^\d{12}$" placeholder="017612345678"> 
+                        <br> 
+
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend>Nachricht</legend>
+
+                        <label for="message">Haben Sie noch etwas zu sagen?</label>
+                        <br>
+                        <textarea id="message"></textarea>
+
+                    </fieldset>
+
+                    <div class="buttons"> 
+                    <input type="submit">
+                    <input type="reset">
+                    </div>
+
+                </form>
+
+               
+            </main>
+             <footer>
+                    <p id="copyright">Copyright 2024 Jimena H / Design: jimena.de / Realisation: jimena.com</p>
+            </footer>
+        </body>
+    </html>
